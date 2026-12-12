@@ -19,7 +19,7 @@
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c694b'/%3E%3Cpath d='M32 8 Q36 28 56 32 Q36 36 32 56 Q28 36 8 32 Q28 28 32 8Z' fill='white'/%3E%3C/svg%3E"
   >
 
-  <link rel="stylesheet" href="/styles.css?v=progress-2026-10-11">
+  <link rel="stylesheet" href="/styles.css?v=clips-captions-1">
 </head>
 
 <body>
@@ -246,16 +246,14 @@
           Videos are sent to Google Gemini for analysis.
           One video is processed at a time.
           Download your finished clips promptly because
-          exports are temporary. Automatic captions,
-          YouTube imports, and Pro subscriptions are
-          not available yet.
+          exports are temporary. Automatic captions are available for spoken audio.
         </p>
       </details>
 
       <p class="notice">
         Free uploads: up to 200 MB and 10 minutes.
         Generate up to three highlights per video.
-        Automatic captions are coming later.
+        Add automatic captions to spoken clips.
       </p>
     </section>
 
@@ -331,10 +329,11 @@
           </label>
 
           <label>
-            Caption style — coming soon
+            Caption style
 
-            <select id="caption" disabled>
-              <option>Bold</option>
+            <select id="caption">
+              <option value="Off">Off</option>
+              <option selected>Bold</option>
               <option>Clean</option>
               <option>Word by word</option>
             </select>
@@ -583,8 +582,7 @@
       Gemini-assisted highlight selection and MP4 exports
       are offered for supported uploads. Signed-in users
       can save project titles and settings when account
-      services are configured. Automatic captions and
-      paid subscriptions are not currently offered.
+      services are configured. Automatic captions are generated from spoken audio.
       No result or performance guarantee is made.
     </p>
 
@@ -699,6 +697,6 @@
   <script src="/config.js?v=200mb-update-2"></script>
 
   <!-- Versioned URL loads the updated 200 MB JavaScript -->
-  <script src="/app.js?v=progress-2026-10-11"></script>
+  <script src="/app.js?v=clips-captions-1"></script>
 </body>
 </html>
